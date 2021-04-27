@@ -9,4 +9,4 @@ Welcome to the ARCOS wiki!
 * [Operations](Operations)
 * [Containerisation](Containerisation)
 * [Integration with research infrastructure](Integration)
-* [Use cases](Use cases)
+* [Use cases](Use_cases)
